@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Option Payoff Calculator</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <div style="max-width:900px;margin:auto;font-family:Arial;">
+    <h2>Option Payoff Calculator</h2>
+
+    <p>
+      Inserisci una lista di opzioni. Il programma calcola e disegna il payoff totale della strategia.
+    </p>
+
+    <table id="optionsTable" border="1" cellpadding="6" style="border-collapse:collapse;width:100%;">
+      <thead>
+        <tr>
+          <th>Tipo</th>
+          <th>Posizione</th>
+          <th>Strike K</th>
+          <th>Quantità</th>
+          <th>Rimuovi</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <br>
+
+    <button onclick="addOption()">Aggiungi opzione</button>
+    <button onclick="generatePayoff()">Genera grafico</button>
+
+    <br><br>
+
+    <canvas id="payoffChart"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
